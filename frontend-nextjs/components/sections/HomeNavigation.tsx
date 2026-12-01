@@ -78,6 +78,14 @@ export default function HomeNavigation() {
               }`}
             />
           </Link>
+          <Link
+            href={`/${locale}/impressies`}
+            prefetch={false}
+            className={linkClass(`/${locale}/impressies`)}
+            aria-current={pathname === `/${locale}/impressies` ? 'page' : undefined}
+          >
+            <span>{t('links.impressions')}</span>
+          </Link>
         </nav>
 
         <details className="relative md:hidden">
@@ -121,6 +129,14 @@ export default function HomeNavigation() {
               aria-current={isActive(`/${locale}/steden`) ? 'page' : undefined}
             >
               {t('links.cities')}
+            </Link>
+            <Link
+              href={`/${locale}/impressies`}
+              prefetch={false}
+              className={`${linkClass(`/${locale}/impressies`)} w-full`}
+              aria-current={pathname === `/${locale}/impressies` ? 'page' : undefined}
+            >
+              {t('links.impressions')}
             </Link>
           </nav>
         </details>

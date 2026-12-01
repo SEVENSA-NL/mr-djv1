@@ -86,3 +86,138 @@ button:focus-visible {
 .marketing-page__hero p {
   @apply text-lg text-slate-600;
 }
+
+.mr-dj-portfolio {
+  --sv-color-panel: #111827;
+  --sv-color-ink: #f9fafb;
+  --sv-color-muted: #d1d5db;
+  --sv-color-border: rgb(255 255 255 / 14%);
+  --sv-color-panel-muted: #0b1120;
+  --sv-brand-accent: #facc15;
+  color: #f9fafb;
+}
+
+.mr-dj-portfolio__intro,
+.mr-dj-portfolio__section {
+  width: min(100% - 2rem, 72rem);
+  margin-inline: auto;
+}
+
+.mr-dj-portfolio__intro {
+  padding-block: clamp(3rem, 7vw, 5rem) 2rem;
+}
+
+.mr-dj-portfolio__intro .eyebrow {
+  margin: 0 0 0.75rem;
+  color: #facc15;
+}
+
+.mr-dj-portfolio__intro h1 {
+  max-width: 16ch;
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 750;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.mr-dj-portfolio__lead {
+  max-width: 58ch;
+  margin-block: 1rem 0;
+  color: #e5e7eb;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.mr-dj-portfolio__disclosure {
+  max-width: 70ch;
+  margin-block: 1rem 0;
+  color: #d1d5db;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.mr-dj-portfolio__section {
+  padding-block: 1rem 4rem;
+}
+
+.mr-dj-portfolio__section h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-weight: 700;
+}
+
+.mr-dj-portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mr-dj-portfolio .sv-case-card {
+  height: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--sv-color-border);
+  border-radius: 1rem;
+  color: var(--sv-color-ink);
+  background: var(--sv-color-panel);
+}
+
+.mr-dj-portfolio .sv-case-card__media {
+  overflow: hidden;
+  background: var(--sv-color-panel-muted);
+}
+
+.mr-dj-portfolio .sv-case-card__media {
+  aspect-ratio: 16 / 10;
+}
+
+.mr-dj-portfolio .sv-case-card__image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mr-dj-portfolio .sv-case-card__body {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+  padding: 1.125rem;
+}
+
+.mr-dj-portfolio .sv-case-card__title {
+  min-width: 0;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.mr-dj-portfolio .sv-case-card__summary {
+  margin: 0;
+  color: var(--sv-color-muted);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.mr-dj-portfolio .sv-case-card__category {
+  color: #facc15;
+}
+
+.mr-dj-portfolio .sv-case-card__link:focus-visible {
+  border-radius: 0.125rem;
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .mr-dj-portfolio .sv-case-card__body {
+    padding: 1rem;
+  }
+}

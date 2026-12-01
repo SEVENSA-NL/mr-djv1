@@ -242,7 +242,8 @@
       "packages": "Pakketten",
       "cities": "Steden",
       "cta": "Bekijk pakketten",
-      "whatsapp": "WhatsApp"
+      "whatsapp": "WhatsApp",
+      "impressions": "Impressies"
     }
   },
   "highlights": {
@@ -305,5 +306,12 @@
     "subtitle": "Bel of mail voor een korte check of volledige intake.",
     "cta": "Bel 040-8422594",
     "email": "info@mr-dj.nl"
+  },
+  "portfolio": {
+    "eyebrow": "Sfeerimpressies",
+    "title": "Een indruk van feesten met Mister DJ",
+    "summary": "Bekijk hoe een muzikale invulling kan aansluiten op een bruiloft, bedrijfsfeest of privéfeest.",
+    "imageDisclosure": "De beelden op deze pagina zijn AI-gegenereerde sfeerbeelden. Ze tonen geen specifieke klant of werkelijk uitgevoerd evenement.",
+    "categoriesTitle": "Kies de sfeer die bij jullie feest past."
   }
 }
