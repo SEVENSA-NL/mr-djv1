@@ -312,6 +312,8 @@
     "title": "A glimpse of events with Mister DJ",
     "summary": "Explore how the music can fit a wedding, corporate event or private celebration.",
     "imageDisclosure": "The images on this page are AI-generated illustrations. They do not depict a specific customer or an event we performed.",
-    "categoriesTitle": "Find the atmosphere for your celebration."
+    "categoriesTitle": "Find the atmosphere for your celebration.",
+    "previewImage": "Enlarge illustration",
+    "closePreview": "Close"
   }
 }

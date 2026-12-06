@@ -104,7 +104,7 @@ export default function ImpressiesPage() {
           <ul className="mr-dj-portfolio__grid">
             {localizedCards.map((card) => (
               <li key={card.category}>
-                <PortfolioCaseCard {...card} />
+                <PortfolioCaseCard {...card} previewLabel={t("previewImage")} closeLabel={t("closePreview")} />
               </li>
             ))}
           </ul>

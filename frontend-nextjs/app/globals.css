@@ -221,3 +221,38 @@ button:focus-visible {
     padding: 1rem;
   }
 }
+
+/* The illustration preview uses the browser's modal and keyboard behavior. */
+.mr-dj-portfolio__preview {
+  margin-top: .75rem;
+  padding: .5rem .75rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+  color: #f9db80;
+}
+.mr-dj-portfolio__preview:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.mr-dj-portfolio__dialog {
+  width: min(720px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #6b6253;
+  border-radius: 1rem;
+  background: #19171c;
+  color: #fff;
+  overflow: auto;
+}
+.mr-dj-portfolio__dialog::backdrop { background: rgb(0 0 0 / 78%); }
+.mr-dj-portfolio__dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.mr-dj-portfolio__dialog-header .mr-dj-portfolio__preview { margin: 0; }
+.mr-dj-portfolio__dialog img { width: 100%; height: auto; }
+.mr-dj-portfolio__dialog figcaption { margin-top: .75rem; }
