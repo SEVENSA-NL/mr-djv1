@@ -1,3 +1,9 @@
+# HISTORICAL - DO NOT APPLY AS-IS.
+# The pinned image localhost:5000/mr-dj-backend@sha256:984d6692... was deleted in
+# the registry GC on 2026-12-15 (receipt registry-tag-gc-20261215T140143Z-3e4e0ae6f569,
+# sha256 b14db56b8ccf94e632565a6dd3c68e10f90ee75a6e900279607a869ed7418b5b).
+# There was no live mr-dj-backend workload at that time. Rebuild the image and re-pin
+# its digest before any apply. Applying this as-is gives ImagePullBackOff.
 apiVersion: external-secrets.io/v1
 kind: ExternalSecret
 metadata:
