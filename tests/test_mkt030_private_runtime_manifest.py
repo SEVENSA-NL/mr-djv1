@@ -68,3 +68,9 @@ def test_runtime_is_immutable_nonroot_private_and_no_send():
         port["port"] for rule in policy["spec"]["egress"] for port in rule.get("ports", [])
     }
     assert egress_ports == {53, 5432, 6379}
+
+
+def test_manifest_is_marked_historical_until_image_is_rebuilt():
+    header = MANIFEST.read_text(encoding="utf-8").split("apiVersion:", 1)[0]
+    assert "HISTORICAL - DO NOT APPLY AS-IS" in header
+    assert "rebuild" in header.lower() and "re-pin" in header
