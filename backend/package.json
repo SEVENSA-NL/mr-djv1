@@ -29,7 +29,7 @@
     "@opentelemetry/sdk-node": "^0.221.0",
     "@opentelemetry/semantic-conventions": "^1.43.0",
     "async-mutex": "^0.4.1",
-    "bullmq": "^5.7.15",
+    "bullmq": "^6.9.0",
     "compression": "^1.7.4",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
