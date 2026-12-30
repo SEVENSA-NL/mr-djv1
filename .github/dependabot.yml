@@ -1,0 +1,26 @@
+# Dependabot scope for mr-djv1 (Chris-besluit 2026-12-12).
+#
+# This file exists only to switch off automatic rebasing of Dependabot pull
+# requests (Actions budget). open-pull-requests-limit: 0 keeps routine
+# version-update PRs off, as they were before this file existed; security
+# updates still apply and are opened as before, they are just not rebased
+# automatically anymore.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+      - "/backend"
+      - "/frontend"
+      - "/frontend-nextjs"
+      - "/mr-dj-eds-components"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    rebase-strategy: "disabled"
+  - package-ecosystem: "pip"
+    directory: "/backend"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    rebase-strategy: "disabled"
